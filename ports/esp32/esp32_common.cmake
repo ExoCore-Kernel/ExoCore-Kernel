@@ -144,6 +144,7 @@ list(APPEND MICROPY_SOURCE_PORT
     esp32_partition.c
     esp32_pcnt.c
     esp32_rmt.c
+    esp32_rmtrx.c
     esp32_ulp.c
     esp32_ldo.c
     modesp32.c
@@ -201,6 +202,7 @@ list(APPEND IDF_COMPONENTS
     spi_flash
     ulp
     vfs
+    wpa_supplicant
 )
 
 # newlib and usb components were removed from ESP-IDF in v6.0, but are still
